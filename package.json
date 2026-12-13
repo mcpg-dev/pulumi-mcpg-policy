@@ -1,6 +1,6 @@
 {
   "name": "@mcpg-dev/pulumi-policy",
-  "version": "0.1.0-rc.23",
+  "version": "0.1.0-rc.25",
   "repository": "https://github.com/mcpg-dev/pulumi-mcpg-policy",
   "description": "Pulumi CrossGuard policy pack mirroring MCPG operator admission rules.",
   "license": "Apache-2.0",
@@ -11,8 +11,8 @@
     "test": "node --test bin/validators.test.js"
   },
   "dependencies": {
-    "@pulumi/policy": "^1.13.0",
-    "@pulumi/pulumi": "^3.278.0"
+    "@pulumi/policy": "^1.22.0",
+    "@pulumi/pulumi": "^3.280.0"
   },
   "devDependencies": {
     "@types/node": "^20",
